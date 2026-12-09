@@ -30,7 +30,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "playwright": "1.63.0",
+    "playwright": "1.65.2",
     "yaml": "2.9.0"
   }
 }
